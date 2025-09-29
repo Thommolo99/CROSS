@@ -1,0 +1,2 @@
+Main-Class: server_package_CROSS.ServerMain
+Class-Path: gson-2.11.0.jar
